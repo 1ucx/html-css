@@ -1,0 +1,45 @@
+
+body {
+    background-color: antiquewhite;
+    font-family: Georgia, 'Times New Roman', Times, serif sans-serif
+}
+h1 {
+    color: brown;
+    font-weight: bold;
+}
+
+#principal {
+    text-align: center;
+    background-color: bisque;
+    color: azure;
+    font-weight: bold;
+
+}
+
+h2 {
+    color: black;
+    font-weight: bold;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading {
+    color: brown;
+
+}
+
+.paragraph {
+    color: darkslategrey;
+
+}
+
+.subheading {
+    color: crimson;
+
+}
+
+.label {
+    background-color: coral;
+}
